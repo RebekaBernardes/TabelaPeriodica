@@ -1,0 +1,67 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table{ width: 90%;}
+th{ height: 100vh;}
+td{
+    width: 5%;
+    height: 9vh}
+
+.border {
+border: solid 1px;
+text-align: center;
+}
+
+h2{
+    margin:0
+}
+
+body{
+    text-align: center;
+}
+
+.borderless{
+    border: none;
+}
+ 
+.nmetais { background-color: rgb(9, 255, 0);}
+.gases {background-color: aqua;}
+.metaisal{background-color: orangered;}
+.metaisalcterr{background-color: gold;}
+.metaistransição{background-color: hotpink;}
+.semimetais{background-color: darkcyan;}
+.halogenio{background-color: aquamarine;}
+.outrosmetais{background-color: deepskyblue;}
+.lantanídeos{background-color: lightskyblue;}
+.actitídios{background-color: pink;}
+
+
+table.legenda {
+    margin-top: 14px;
+    border-spacing: 0;
+}
+
+table.legenda td {
+    width: auto;
+    height: auto;
+    border: none;
+    padding: 4px 12px;
+    white-space: nowrap;
+}
+
+table.legenda td p {
+    font-size: 20px;
+    color: #222;
+    display: inline;
+}
+
+.cor {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    vertical-align: middle;
+    margin-right: 4px;
+}
